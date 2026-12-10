@@ -1,0 +1,8 @@
+# never commit secrets or source spreadsheets
+.env
+*.env
+*.xlsx
+*.xls
+*.local
+__pycache__/
+*.pyc
